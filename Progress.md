@@ -17,4 +17,4 @@ How I’ll know it worked: Each version should beat the one before it most of th
 Time tracking: I’ll keep a log with the date, hours worked, and what I did in each session.
 
 12/7 - worked for 2 hours making random-move bot
-12/8 - 
+12/8 - worked for 3 hours making greedy bot and an arena tool
