@@ -87,9 +87,12 @@ def play_game(cmd1, cmd2, strict):
                 "%d %d\n" % rc(b, c) for b, c in sorted(moves, key=lambda m: rc(*m)))
             proc = procs[p]
             t0 = time.perf_counter()
-            proc.stdin.write(msg)
-            proc.stdin.flush()
-            line = proc.stdout.readline()
+            try:
+                proc.stdin.write(msg)
+                proc.stdin.flush()
+                line = proc.stdout.readline()
+            except BrokenPipeError:   # the bot already exited
+                line = ""
             ms = (time.perf_counter() - t0) * 1000
             limit = FIRST_LIMIT_MS if turns[p] == 0 else TURN_LIMIT_MS
             if turns[p] > 0:
