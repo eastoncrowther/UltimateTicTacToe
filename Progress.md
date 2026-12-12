@@ -17,8 +17,15 @@ How I’ll know it worked: Each version should beat the one before it most of th
 Time tracking: I’ll keep a log with the date, hours worked, and what I did in each session.
 
 12/7 - worked for 2 hours making random-move bot
+
 12/8 - worked for 3 hours making greedy bot and an arena tool
+
 12/8 - worked for 4 hours implementing minimax
+
 12/10 - worked for 2 hours on Monte Carlo Tree Search
+
 12/11 - worked for 1 hour on Monte Carlo Tree Search
+
 12/12 - worked for 4 hours on Monte Carlo Tree Search
+
+12/12 - worked for 2 hours testing the bots on CodinGame
